@@ -154,6 +154,7 @@ Several limitations remain:
 
 - **Prediction accuracy:** The achieved MAE is not sufficiently low for reliable real-time electricity price predictions.
 - **Input data:** Additional data did not consistently improve the predictions. Better-quality or more relevant data could potentially lead to better results.
+- **Test data**: The test data started right after the training data. A gap might have worsened performance.
 - **Model architecture:** The project exclusively focused on MLPs. Other machine learning approaches would most likely be more suitable for this type of time-series prediction.
 - **Training:** Different training configurations and architectures were explored, but the optimal setup has not necessarily been found.
 
@@ -163,6 +164,7 @@ Potential future improvements include:
 2. Finding additional and potentially more relevant data sources.
 3. Exploring different approaches to time-series forecasting.
 4. Further investigating which input variables actually contribute to prediction accuracy.
+5. Use the later training data disproportionately to give renewables a stronger presence in the model.
 
 ## 8. Technologies & Tools
 
