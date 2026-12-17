@@ -227,3 +227,8 @@ The most important things I learned were:
 ## 11. References
 
 All external datasets and their original sources are listed in Section 4.
+
+## Autoren
+Dieses Projekt wurde gemeinsam entwickelt von:
+- **Maurin Casserini** – [@maurincasserini](https://github.com/maurincasserini)
+- **Tobias Jenni** – [@tobiasjenni13-star](https://github.com/tobiasjenni13-star)
